@@ -1,8 +1,42 @@
-actual_cost = float(input("Please enter the actual price: "))
-sale_amount = float(input("Please enter the actual sales amount"))
+a = 100
+b = 50
+c = 25
 
-if (sale_amount > actual_cost):
-    amount = sale_amount - actual_cost
-    print("Total Profit = {0}".format(amount))
+if a != b :
+    print(True)
+
 else:
-    print("No Profit!")
+    print(False)
+
+if b != c :
+    print(True)
+
+else:
+    print(False)
+
+a = ("CODINGAL")
+b = ("PYTHON")
+
+if a != b :
+  print("there two diffrent words read a dictionary.")
+
+else :
+    print("There the same words.")
+
+a = 2
+b = 1
+
+if a == 1 and b == 5:
+   print("Hello")
+
+else :
+    print("Bye")
+
+
+a = int(input("Enter a number."))
+
+if a % 2 == 0 :
+  print("True")
+
+else :
+   print("False")

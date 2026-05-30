@@ -1,9 +1,26 @@
-num=15
+a = 1
+b = 5 
+c = 10
 
-if num > 16:
+if a and b and c > 10 :
+    print("all true")
 
- print(num, "is greater than 15.")
+else :
+    print("At least one false")
 
-if num <16:
-  print(num,"is smaller than.")
+a = 10
+b = 1
+c = 6
 
+if a > 0 or b > 0  :
+    print("Either is greater than 0")
+
+else :
+    print("No number is greater than 0")
+
+
+if b > 0 or c > 0 :
+    print("Either is greater than 0")
+
+else :
+    print("No number is greater than 0")
